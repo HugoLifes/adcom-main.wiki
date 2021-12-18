@@ -51,7 +51,7 @@ Esta pagina de la aplicación se encarga de logear al usuario y validar varios e
 
 Este archivo es representa la vista del menu principal que contiene, el gridView a donde se pueden acceder los diferentes servicios de la app, nombre del usuario, logos y apartado de servicios
 
-> ### Funcionalidad 
+### Funcionalidad 
 la función login carga los datos y los manda al mainMenu (sección siguiente) 
 los datos que carga son:
    Nombre
