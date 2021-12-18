@@ -38,9 +38,32 @@ En esta pantalla se tiene la instancia del guardado en memoria, para obtener el 
 
 `InitState()` se ejecuta primero que todo, antes de que todo cargue, esta función esta presente en la mayoría del proyecto (si no es que en todo).
 
+## loginPage.dart
+Esta pagina de la aplicación se encarga de logear al usuario y validar varios estados que puedan ocurrir en caso de error o su contraparte.
+
+### Funcionalidad
+
+1. `Provider.of<EventProvider>(context, listen:false).login(params)`
+
+> Esta funcion se encarga de llamar al login y tambien informar al estado de lo que vaya a suceder, ya sea un logeo correcto o incorrecto,
+
 ## mainMenu.dart
 
+Este archivo es representa la vista del menu principal que contiene, el gridView a donde se pueden acceder los diferentes servicios de la app, nombre del usuario, logos y apartado de servicios
 
+> ### Funcionalidad 
+la función login carga los datos y los manda al mainMenu (sección siguiente) 
+los datos que carga son:
+   Nombre
+   IdUsuario
+   IdResidente
+   TipoUsuario
+   IdCom
+   Comunidad
+   noInterno
+   Calle
+
+1. `somData()`
 
 
 
