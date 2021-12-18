@@ -46,7 +46,7 @@ Esta pagina de la aplicación se encarga de logear al usuario y validar varios e
 1. `Provider.of<EventProvider>(context, listen:false).login(params)`
 
 > Esta funcion se encarga de llamar al login y tambien informar al estado de lo que vaya a suceder, ya sea un logeo correcto o incorrecto.
-### Funcionalidad 
+
 La función login carga los datos y los manda al mainMenu a una función llamada Somdata (sección siguiente) 
 los datos que carga son:
    Nombre,
@@ -64,6 +64,8 @@ la funcionalidad que carga los datos en memoria es
 
 Este archivo es representa la vista del menu principal que contiene, el gridView a donde se pueden acceder los diferentes servicios de la app, nombre del usuario, logos y apartado de servicios.
 
+
+### Funcionalidad
 1. `somData()`
 
 
